@@ -1,0 +1,14 @@
+คำถามท้าย Lab
+
+1.
+-> DNS: แปลงชื่อโดเมนเป็น IP Address ของ Web Server
+-> TCP/TLS: เบราว์เซอร์เชื่อมต่อกับเซิร์ฟเวอร์โดยเข้ารหัสด้วย TLS
+-> HTTP Request: ส่งคำขอ GET ไปยัง Server พร้อมด้วย Request Headers
+-> HTTP Response: Web Server ตอบกลับ Status Code -> 200 + Response Headers + ไฟล์HTML (Headers › Status, แท็บ Response)
+-> Render: เบราว์เซอร์อ่าน HTML แล้วขอไฟล์CSS / JS / รูปเพิ่ม (request ย่อย) จากนั้นวาดหน้าเว็บ
+
+2.
+-> Status code 200 หมายถึงสําเร็จ ได้ข้อมูลตามที่ขอ — WS 1-2 ข้อ 1 (request แรกของเว็บ)
+-> Status code 301 หมายถึงย้ายที่อยู่ถาวร เบราว์เซอร์พาไป URL ใหม่ให้อัตโนมัติ เช่น เปิด http:// แล้วถูกพาไป https://
+-> Status code 404 หมายถึงไม่พบหน้าที่ขอ
+-> Status code 500 หมายถึงโปรแกรมฝั่งเซิร์ฟเวอร์ทํางานผิดพลาด
