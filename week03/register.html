@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    
+    <h2>สมัครสมาขิกชมรม TNI Web Club</h2>
+
+    <form action="#" method="post">
+
+        <fieldset>
+
+            <legend>ข้อมูลส่วนตัว</legend>
+
+            <p>
+                <label for="stdid">รหัสนักศึกษา</label><br>
+                <input type="text" id="stdid" name="stdid" required pattern="[0-9]{10}" placeholder="เลข 10 หลัก" title="ตัวเลข 10 หลัก">
+            </p>
+
+            <p>
+                <label for="fullname">ชื่อ-นามสกุล</label><br>
+                <input type="text" id="fullname" name="fullname" required>
+            </p>
+
+            <p>
+                <label for="email">อีเมล</label><br>
+                <input type="email" id="email" name="email" required placeholder="name@tni.ac.th">
+            </p>
+
+            <p>
+                <label for="birth">วันเกิด</label><br>
+                <input type="date" id="birth" name="birth">
+            </p>
+
+            <p>
+                เพศ:
+                <input type="radio" id="m" name="gender" value="M">
+                <label for="m">ชาย</label>
+                <input type="radio" id="f" name="gender" value="F">
+                <label for="f">หญิง</label>
+                <input type="radio" id="o" name="gender" value="O">
+                <label for="o">ไม่ระบุ</label>
+            </p>
+
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+            
+            <legend>ข้อมูลการศึกษา</legend>
+
+            <p>
+                <label for="major">สาขา</label><br>
+                <select id="major" name="major">
+                    <option value="">-- เลือกสาขา --</option>
+                    <option value="IT">เทคโนโลยีสารสนเทศ</option>
+                    <option value="DS">วิทยาการข้อมูลและการวิเคราะห์ข้อมูล</option>
+                    <option value="CE">วิศวกรรมคอมพิวเตอร์</option>
+                </select>
+            </p>
+
+            <p>
+                <label for="year">ชั้นปี</label>
+                <input type="number" id="year" name="year" min="1" max="4" value="1">
+            </p>
+
+            <p>
+                ความสนใจ:
+                <input type="checkbox" id="i1" name="interest[]" value="frontend">
+                <label for="i1">Front-end</label>
+
+                <input type="checkbox" id="i2" name="interest[]" value="backend">
+                <label for="i2">Back-end</label>
+
+                <input type="checkbox" id="i3" name="interest[]" value="uxui">
+                <label for="i3">UX/UI</label>
+            </p>
+
+            <p>
+                <label for="about">แนะนำตัวสั้นๆ:</label><br>
+                <textarea id="about" name="about" rows="4" cols="40" maxlength="300"></textarea>
+            </p>
+
+            <p>
+                <label for="photo">รูปถ่าย</label>
+                <input type="file" id="photo" name="photo" accept="image/*">
+            </p>
+
+        </fieldset>
+
+        <p>
+            <input type="checkbox" id="agree" name="agree" required>
+            <label for="agree">ยอมรับเงื่อนไขการใช้งาน</label>
+        </p>
+        
+        <button type="submit">สมัครสมาชิก</button>
+        <button type="reset">ล้างข้อมูล</button>
+
+    </form>
+
+</body>
+</html>
