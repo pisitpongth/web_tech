@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <h2>แบบประเมินรายวิชา ITE-209 / DAT203</h2>
+
+    <form>
+
+        <fieldset>
+
+            <legend>ความพึงพอใจ (1 = น้อยสุด, 5 = มากที่สุด)</legend>
+
+            <p>
+
+                1. เนื้อหาเข้าใจง่าย<br>
+
+                <input type="radio" id="input1" name="satisfaction" value="1">
+                <label for="input1">1</label>
+
+                <input type="radio" id="input2" name="satisfaction" value="2">
+                <label for="input2">2</label>
+
+                <input type="radio" id="input3" name="satisfaction" value="3">
+                <label for="input3">3</label>
+
+                <input type="radio" id="input4" name="satisfaction" value="4">
+                <label for="input4">4</label>
+
+                <input type="radio" id="input5" name="satisfaction" value="5">
+                <label for="input5">5</label>
+
+            </p>
+
+            <p>
+
+                2. ใบงานและ Workshop ช่วยให้ทำได้จริง<br>
+
+                <input type="radio" id="question2-rating1" name="question2" value="1">
+                <label for="question2-rating1">1</label>
+
+                <input type="radio" id="question2-rating2" name="question2" value="2">
+                <label for="question2-rating2">2</label>
+
+                <input type="radio" id="question2-rating3" name="question2" value="3">
+                <label for="question2-rating3">3</label>
+
+                <input type="radio" id="question2-rating4" name="question2" value="4">
+                <label for="question2-rating4">4</label>
+
+                <input type="radio" id="question2-rating5" name="question2" value="5">
+                <label for="question2-rating5">5</label>
+
+            </p>
+
+            <p>
+
+                3. ภาพรวมความพึงพอใจต่อรายวิชา<br>
+
+                <input type="radio" id="question3-rating1" name="question3" value="1">
+                <label for="question3-rating1">1</label>
+
+                <input type="radio" id="question3-rating2" name="question3" value="2">
+                <label for="question3-rating2">2</label>
+
+                <input type="radio" id="question3-rating3" name="question3" value="3">
+                <label for="question3-rating3">3</label>
+
+                <input type="radio" id="question3-rating4" name="question3" value="4">
+                <label for="question3-rating4">4</label>
+
+                <input type="radio" id="question3-rating5" name="question3" value="5">
+                <label for="question3-rating5">5</label>
+
+            </p>
+
+        </fieldset>
+
+        <br>
+
+        ชั้นปี
+
+        <select name="year" id="year">
+            <option value="">-- เลือกชั้นปี --</option>
+            <option value="1">1</option>
+            <option value="2">2</option>
+            <option value="3">3</option>
+            <option value="4">4</option>
+        </select>
+
+        <br>
+        <br>
+        
+        <label for="comment">ข้อเสนอแนะ</label><br>
+        <textarea id="comment" name="comment" rows="4" cols="60" maxlength="300"></textarea>
+
+        <br>
+        <br>
+
+        <button type="submit">ส่งแบบประเมิน</button>
+
+    </form>
+</body>
+</html>
